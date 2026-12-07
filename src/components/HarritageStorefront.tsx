@@ -122,7 +122,7 @@ export function HarritageStorefront() {
             <button
               type="button"
               onClick={() => setDrawerOpen(true)}
-              className="inline-flex min-h-[44px] items-center gap-2 rounded-full bg-amber px-4 text-sm font-bold text-pine transition-opacity hover:opacity-90"
+              className="hidden min-h-[44px] items-center gap-2 rounded-full bg-amber px-4 text-sm font-bold text-pine transition-opacity hover:opacity-90 sm:inline-flex"
             >
               <ShoppingBag className="h-4 w-4" aria-hidden="true" />
               <span>Order List</span>
@@ -188,7 +188,18 @@ export function HarritageStorefront() {
       <main>
         {/* Hero */}
         <section className="relative overflow-hidden bg-pine py-14 text-ivory sm:py-20">
-          <div className="mx-auto grid max-w-6xl items-center gap-10 px-4 sm:px-6 lg:grid-cols-12">
+          <Image
+            src="/images/hero-farm.jpg"
+            alt="Harritage Farms poultry and quail farm in Calabar"
+            fill
+            priority
+            className="object-cover object-center"
+          />
+          <div
+            className="absolute inset-0 bg-gradient-to-r from-pine/95 via-pine/88 to-pine/75"
+            aria-hidden="true"
+          />
+          <div className="relative z-10 mx-auto grid max-w-6xl items-center gap-10 px-4 sm:px-6 lg:grid-cols-12">
             <div className="lg:col-span-7">
               <span className="inline-flex items-center gap-2 rounded-full bg-ivory/10 px-3.5 py-1.5 text-xs font-bold uppercase tracking-wider text-amber">
                 <MapPin className="h-3.5 w-3.5" aria-hidden="true" />
@@ -503,8 +514,8 @@ export function HarritageStorefront() {
             <div className="lg:col-span-5">
               <div className="relative aspect-[16/10] overflow-hidden rounded-2xl border border-ivory/15">
                 <Image
-                  src="/images/advisory.svg"
-                  alt="Quail farming business plans and software (sample visual)"
+                  src="/images/advisory.jpg"
+                  alt="Quail farming business plans and management software"
                   fill
                   className="object-cover"
                 />

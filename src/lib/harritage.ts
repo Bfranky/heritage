@@ -45,8 +45,8 @@ export const CATALOG_ITEMS: CatalogItem[] = [
     description:
       "Healthy, well-raised quail birds including point-of-lay birds around 41 days old, ready for immediate egg production or table supply.",
     highlights: ["Point-of-lay (~41 days)", "Retail & bulk batches", "Waybill available"],
-    image: "/images/quail-birds.svg",
-    alt: "Quail birds supplied by Harritage Farms (sample visual)",
+    image: "/images/quail-birds.jpg",
+    alt: "Point-of-lay quail birds supplied by Harritage Farms",
   },
   {
     id: "quail-eggs",
@@ -57,8 +57,8 @@ export const CATALOG_ITEMS: CatalogItem[] = [
     description:
       "Nutrient-rich, farm-fresh quail eggs packed securely for households, stores, hospitals, bakeries, and restaurants.",
     highlights: ["Fresh daily collection", "Secure crate packing", "Store & hospital supply"],
-    image: "/images/quail-eggs.svg",
-    alt: "Fresh speckled quail eggs in trays (sample visual)",
+    image: "/images/quail-eggs.jpg",
+    alt: "Fresh speckled quail eggs packed in trays",
   },
   {
     id: "day-old-broilers",
@@ -69,8 +69,8 @@ export const CATALOG_ITEMS: CatalogItem[] = [
     description:
       "Strong, active day-old broiler chicks sourced for fast growth and reliable flock performance on your farm.",
     highlights: ["Active, healthy stock", "Farm & commercial orders", "Calabar & waybill"],
-    image: "/images/broilers.svg",
-    alt: "Day-old broiler chicks (sample visual)",
+    image: "/images/broilers.jpg",
+    alt: "Healthy day-old broiler chicks",
   },
   {
     id: "turkeys",
@@ -81,8 +81,8 @@ export const CATALOG_ITEMS: CatalogItem[] = [
     description:
       "Healthy turkeys raised for households, hotels, restaurants, event caterers, and festive or bulk food orders.",
     highlights: ["Well-fed stock", "Hotels & caterers", "Pickup or delivery"],
-    image: "/images/turkeys.svg",
-    alt: "Turkeys raised at Harritage Farms (sample visual)",
+    image: "/images/turkeys.jpg",
+    alt: "Farm-raised turkeys at Harritage Farms",
   },
   {
     id: "battery-cages",
@@ -97,8 +97,8 @@ export const CATALOG_ITEMS: CatalogItem[] = [
       "Feeders included",
       "Site visit for sizing",
     ],
-    image: "/images/battery-cage.svg",
-    alt: "Galvanized poultry battery cage with drinkers and feeders (sample visual)",
+    image: "/images/battery-cage.jpg",
+    alt: "Galvanized poultry battery cage with drinkers and feeders",
   },
   {
     id: "quail-advisory",
@@ -113,8 +113,8 @@ export const CATALOG_ITEMS: CatalogItem[] = [
       "Farm management software",
       "Practical setup guides",
     ],
-    image: "/images/advisory.svg",
-    alt: "Quail farming business plan and management software (sample visual)",
+    image: "/images/advisory.jpg",
+    alt: "Quail farming business plan and management software",
   },
 ];
 
